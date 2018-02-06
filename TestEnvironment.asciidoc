@@ -1,0 +1,2 @@
+
+- Machine to Machine interface testing: https://oscardevt.meteoswiss.ch/surface/index.html#/m2m
